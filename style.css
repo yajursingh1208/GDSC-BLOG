@@ -1,0 +1,129 @@
+/* style.css */
+
+/* Global styles for the entire page */
+body {
+    font-family: Arial, sans-serif; /* Use a clean, common font */
+    background-color: #121212; /* Dark background color */
+    color: #f0f0f0; /* Light text color for contrast */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Remove default link underlines */
+a {
+    color: #4CAF50; /* A green accent color for links */
+    text-decoration: none;
+}
+
+header {
+    background-color: #1e1e1e;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+/* style.css */
+
+/* Center content horizontally */
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Hero section for the homepage */
+.hero-section {
+    text-align: center;
+    padding: 50px 0;
+    background-color: #282828;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+.hero-section h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.posts-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Grid layout for blog posts */
+#posts-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.post-card {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.post-card h3 {
+    margin-top: 0;
+}
+
+/* Forms and Buttons */
+.form-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh; /* Takes up most of the viewport height */
+}
+
+.form-container {
+    background-color: #1e1e1e;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 400px;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#auth-form input,
+#post-form input,
+#post-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #333;
+    background-color: #282828;
+    color: #f0f0f0;
+    border-radius: 5px;
+}
+
+#auth-form button {
+    width: 100%;
+    margin-bottom: 10px;
+}
